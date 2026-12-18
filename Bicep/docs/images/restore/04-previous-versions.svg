@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Windows Properties, Previous Versions tab: pick a version from before the deletion and click Open">
+<rect width="900" height="520" fill="#faf9f8"/>
+<rect x="0" y="0" width="900" height="520" rx="0" fill="#faf9f8" stroke="none" stroke-width="1"/>
+<rect x="30" y="30" width="330" height="200" rx="4" fill="#fff" stroke="#c8c6c4" stroke-width="1"/>
+<text x="46" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">P:\DEPT1\SITE1  –  File Explorer</text>
+<text x="56" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📁 room01</text>
+<text x="56" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📁 room02</text>
+<text x="56" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📁 room03</text>
+<rect x="150" y="110" width="190" height="104" rx="3" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="164" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Open in new window</text>
+<text x="164" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Copy</text>
+<rect x="152" y="174" width="186" height="26" rx="0" fill="#edebe9" stroke="none" stroke-width="1"/>
+<text x="164" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Properties</text>
+<rect x="149" y="171" width="192" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="352" cy="187" r="12" fill="#d13438"/>
+<text x="352" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="40" y="260" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">3  Right-click in the folder</text>
+<text x="40" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">    (or on it) → Properties.</text>
+<rect x="400" y="30" width="470" height="450" rx="4" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<rect x="400" y="30" width="470" height="32" rx="4" fill="#f3f2f1" stroke="none" stroke-width="1"/>
+<text x="414" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">SITE1 Properties</text>
+<text x="850" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="end">✕</text>
+<text x="419" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">General</text>
+<text x="491.4" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">Sharing</text>
+<text x="563.8" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">Security</text>
+<rect x="634.4" y="70" width="140.4" height="26" rx="0" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<rect x="631.4" y="67" width="146.4" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="790.8" cy="83" r="12" fill="#d13438"/>
+<text x="790.8" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="643.4" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="600" text-anchor="start">Previous Versions</text>
+<text x="416" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">Folder versions:</text>
+<rect x="416" y="134" width="438" height="170" rx="0" fill="#fff" stroke="#c8c6c4" stroke-width="1"/>
+<rect x="416" y="134" width="438" height="24" rx="0" fill="#f3f2f1" stroke="none" stroke-width="1"/>
+<text x="426" y="151" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Name</text>
+<text x="630" y="151" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Date modified</text>
+<text x="426" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📁 SITE1</text>
+<text x="630" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">16.12.2026 06:00</text>
+<rect x="417" y="190" width="436" height="26" rx="0" fill="#cce4f7" stroke="none" stroke-width="1"/>
+<text x="426" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📁 SITE1</text>
+<text x="630" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">15.12.2026 06:00</text>
+<text x="426" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📁 SITE1</text>
+<text x="630" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">14.12.2026 06:00</text>
+<rect x="414" y="187" width="442" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="870" cy="203" r="12" fill="#d13438"/>
+<text x="870" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<text x="416" y="326" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="normal" text-anchor="start" font-style="italic">Pick the last version from BEFORE the deletion.</text>
+<rect x="416" y="420" width="90" height="28" rx="3" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="461.0" y="439" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="middle">Open  ▾</text>
+<rect x="413" y="417" width="96" height="34" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="522" cy="434" r="12" fill="#d13438"/>
+<text x="522" y="439" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<rect x="550" y="420" width="90" height="28" rx="3" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="595.0" y="439" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="middle">Restore  ▾</text>
+<text x="650" y="439" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#d13438" font-weight="normal" text-anchor="start">← do not use (overwrites the folder)</text>
+<text x="416" y="370" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">5  Open → find the file → Copy → Paste it back</text>
+<text x="416" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">    into the real folder.</text>
+<text x="890" y="512" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8a8886" text-anchor="end" font-style="italic">Illustration – not a screenshot. Buttons and texts can differ slightly in the real portal and Windows.</text>
+</svg>

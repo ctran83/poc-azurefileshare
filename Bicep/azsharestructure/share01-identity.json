@@ -1,0 +1,31 @@
+{
+  "_comment": "Example identity file for share 'share01'. 'principals': identities used in share01.json, resolved from Entra ID / AD. Set-FolderAccessRest.ps1 and Repair-AclInheritance.ps1 take the SID from here (no Graph lookup), and params/azfileshareprem.bicepparam assigns 'shareRole' on the share. AD-synced principals use their on-prem SID (onPremisesSecurityIdentifier); cloud-only principals use the Entra SID S-1-12-1-... derived from the object ID. Refresh 'objectId'/'sid' if a principal is recreated. 'users': cloud-only Entra ID users to create with ../scripts/New-EntraUsers.ps1 (UPN = <mailNickname>@<upnSuffix>), one per folder. Passwords are never stored here. All IDs below are PLACEHOLDERS: replace them with the real values from Entra ID.",
+  "share": "share01",
+  "principals": [
+    { "name": "grp-afs-helpdesk", "type": "Group", "objectId": "00000000-0000-0000-0000-000000000101", "sid": "S-1-5-21-1111111111-2222222222-3333333333-1101", "source": "AD (synced)", "shareRole": "Contributor" },
+    { "name": "grp-afs-dept1-all", "type": "Group", "objectId": "00000000-0000-0000-0000-000000000102", "sid": "S-1-5-21-1111111111-2222222222-3333333333-1102", "source": "AD (synced)", "shareRole": "Contributor" },
+    { "name": "grp-afs-dept2-all", "type": "Group", "objectId": "00000000-0000-0000-0000-000000000103", "sid": "S-1-5-21-1111111111-2222222222-3333333333-1103", "source": "AD (synced)", "shareRole": "Contributor" },
+    { "name": "share01.dept1.site1.room01", "type": "User", "objectId": "00000000-0000-0000-0000-000000000201", "sid": "S-1-12-1-0-0-0-16908288", "source": "Entra (cloud-only)", "shareRole": "Contributor" },
+    { "name": "share01.dept1.site1.room02", "type": "User", "objectId": "00000000-0000-0000-0000-000000000202", "sid": "S-1-12-1-0-0-0-33685504", "source": "Entra (cloud-only)", "shareRole": "Contributor" }
+  ],
+  "upnSuffix": "contoso.com",
+  "defaults": {
+    "accountEnabled": true,
+    "usageLocation": "NO",
+    "forceChangePasswordNextSignIn": false
+  },
+  "users": [
+    {
+      "mailNickname": "share01.dept1.site1.room01",
+      "displayName": "share01.dept1.site1.room01",
+      "share": "share01",
+      "folder": "DEPT1/SITE1/room01"
+    },
+    {
+      "mailNickname": "share01.dept1.site1.room02",
+      "displayName": "share01.dept1.site1.room02",
+      "share": "share01",
+      "folder": "DEPT1/SITE1/room02"
+    }
+  ]
+}

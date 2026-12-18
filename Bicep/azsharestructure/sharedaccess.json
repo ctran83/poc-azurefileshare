@@ -1,0 +1,26 @@
+{
+  "_comment": "Folders shared with another unit (optional). Tree: share -> owning unit (top-level folder) -> location (level 2) -> folders (level 3). Every folder under a location is shared with 'sharedWith': its group ('identity') gets 'access' on <share>/<unit>/<location>/<folder> (inherited by everything in it), plus List on the location, the unit folder and the share root so it can browse there. Folders come from <share>.json. 'principals': the shared-with groups and the shares they need a share-level role on (params/azfileshareprem.bicepparam adds the role unless the principal already has one from <share>-identity.json). 'storageAccounts': the only accounts it is applied to (Set-FolderAccessRest.ps1 skips it for other accounts). All IDs are PLACEHOLDERS.",
+  "storageAccounts": ["stafsprodnoe001"],
+  "shares": [
+    {
+      "name": "share01",
+      "units": [
+        {
+          "unit": "DEPT1", "unitName": "Department 1",
+          "locations": [
+            {
+              "location": "SITE1",
+              "sharedWith": "DEPT3", "sharedWithName": "Department 3", "identity": "grp-afs-dept3-all", "access": "ReadWrite",
+              "folders": [
+                {"folder": "room02", "description": "Room 2 (shared with Department 3)"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "principals": [
+    {"name": "grp-afs-dept3-all", "type": "Group", "objectId": "00000000-0000-0000-0000-000000000104", "sid": "S-1-5-21-1111111111-2222222222-3333333333-1104", "source": "AD (synced)", "shareRole": "Contributor", "shares": ["share01"]}
+  ]
+}

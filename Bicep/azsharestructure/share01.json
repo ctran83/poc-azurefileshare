@@ -1,0 +1,72 @@
+{
+  "_comment": "Example folder tree + permissions for share 'share01'. Copy this file per share (<share>.json) and replace the folders and identities. Levels: root -> level 1 -> level 2 -> level 3 -> level 4. Each level has its own 'access' list (empty = inherit only). inheritance: true = the share root gets inheritance off with the 'baseline' ACEs; every folder below inherits from its parent and adds its own 'access' entries. access: Read (read/list/execute, this folder + everything below), ReadWrite (Modify, same scope), List (see this folder's contents only). identity: group displayName, user mailNickname or UPN; the SID/objectId comes from <share>-identity.json. Use 'sid' for well-known principals. '_access' = parked (ignored by the scripts). protectFolders: every folder from this file gets Deny DELETE for identities with ReadWrite, except 'exempt'.",
+  "inheritance": true,
+  "baseline": [
+    {
+      "identity": "CREATOR OWNER",
+      "sid": "S-1-3-0",
+      "rights": "FullControl",
+      "appliesTo": "SubfoldersAndFilesOnly"
+    },
+    {
+      "identity": "NT AUTHORITY\\SYSTEM",
+      "sid": "S-1-5-18",
+      "rights": "FullControl",
+      "appliesTo": "ThisFolderSubfoldersAndFiles"
+    },
+    {
+      "identity": "BUILTIN\\Administrators",
+      "sid": "S-1-5-32-544",
+      "rights": "FullControl",
+      "appliesTo": "ThisFolderSubfoldersAndFiles"
+    }
+  ],
+  "shares": [
+    {
+      "name": "share01",
+      "protectFolders": { "exempt": [ "grp-afs-helpdesk" ] },
+      "root": {
+        "access": [
+          { "identity": "grp-afs-helpdesk", "access": "ReadWrite" },
+          { "identity": "grp-afs-dept1-all", "access": "List" },
+          { "identity": "grp-afs-dept2-all", "access": "List" }
+        ]
+      },
+      "folders": [
+        {
+          "name": "DEPT1",
+          "access": [
+            { "identity": "grp-afs-helpdesk", "access": "ReadWrite" },
+            { "identity": "grp-afs-dept1-all", "access": "ReadWrite" }
+          ],
+          "folders": [
+            {
+              "name": "SITE1",
+              "access": [],
+              "folders": [
+                { "name": "room01", "access": [{ "identity": "share01.dept1.site1.room01", "access": "ReadWrite" }], "folders": [] },
+                { "name": "room02", "access": [{ "identity": "share01.dept1.site1.room02", "access": "ReadWrite" }], "folders": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DEPT2",
+          "access": [
+            { "identity": "grp-afs-helpdesk", "access": "ReadWrite" },
+            { "identity": "grp-afs-dept2-all", "access": "ReadWrite" }
+          ],
+          "folders": [
+            {
+              "name": "SITE1",
+              "access": [],
+              "folders": [
+                { "name": "room01", "access": [], "folders": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="File share Snapshots: switch to Entra account, browse the snapshot, three dots on the file, Restore as copy">
+<rect width="1000" height="560" fill="#faf9f8"/>
+<rect x="0" y="0" width="1000" height="40" rx="0" fill="#1b1a19" stroke="none" stroke-width="1"/>
+<text x="16" y="26" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#fff" font-weight="600" text-anchor="start">Microsoft Azure</text>
+<rect x="300" y="8" width="360" height="24" rx="3" fill="#3b3a39" stroke="none" stroke-width="1"/>
+<text x="312" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c8c6c4" font-weight="normal" text-anchor="start">Search resources, services, and docs (G+/)</text>
+<text x="20" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#0f6cbd" font-weight="normal" text-anchor="start">Home &gt; Storage accounts &gt; stafsprodnoe001 &gt; File shares &gt; share01</text>
+<text x="20" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#242424" font-weight="600" text-anchor="start">share01 | Snapshots</text>
+<rect x="0" y="108" width="210" height="452" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<line x1="210" y1="108" x2="210" y2="560" stroke="#e0e0e0" stroke-width="1"/>
+<text x="28" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Overview</text>
+<text x="28" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Browse</text>
+<text x="28" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Access control (IAM)</text>
+<text x="16" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="600" text-anchor="start">Operations</text>
+<rect x="4" y="225" width="202" height="24" rx="3" fill="#edebe9" stroke="none" stroke-width="1"/>
+<text x="28" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">Snapshots</text>
+<text x="28" y="270" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Backup</text>
+<text x="16" y="298" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="600" text-anchor="start">Settings</text>
+<text x="28" y="324" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Properties</text>
+<rect x="5" y="221" width="200" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="196" cy="237" r="12" fill="#d13438"/>
+<text x="196" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<rect x="230" y="116" width="750" height="34" rx="3" fill="#fff4ce" stroke="#f2c811" stroke-width="1"/>
+<text x="242" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">⚠ You do not have permissions to list the data using your user account.</text>
+<text x="700" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#0f6cbd" font-weight="600" text-anchor="start">Switch to Microsoft Entra user account</text>
+<rect x="693" y="121" width="256" height="26" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="964" cy="134" r="12" fill="#d13438"/>
+<text x="964" y="139" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="230" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0f6cbd" font-weight="normal" text-anchor="start">share01 (snapshot 15.12.2026 06:00)  &gt;  DEPT1  &gt;  SITE1  &gt;  room01</text>
+<circle cx="634" cy="172" r="12" fill="#d13438"/>
+<text x="634" y="177" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<rect x="230" y="190" width="470" height="28" rx="0" fill="#f3f2f1" stroke="none" stroke-width="1"/>
+<text x="240" y="209" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Name</text>
+<text x="490" y="209" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Size</text>
+<text x="240" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📄 Report.docx</text>
+<text x="490" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">48 KiB</text>
+<text x="670" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#242424" font-weight="bold" text-anchor="start">…</text>
+<line x1="230" y1="252" x2="700" y2="252" stroke="#e0e0e0" stroke-width="1"/>
+<text x="240" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">📄 Notes.pdf</text>
+<text x="490" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">120 KiB</text>
+<text x="670" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#242424" font-weight="bold" text-anchor="start">…</text>
+<line x1="230" y1="284" x2="700" y2="284" stroke="#e0e0e0" stroke-width="1"/>
+<rect x="560" y="250" width="130" height="64" rx="3" fill="#fff" stroke="#c8c6c4" stroke-width="1"/>
+<text x="576" y="274" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">Restore</text>
+<rect x="561" y="255" width="128" height="30" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<text x="576" y="302" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Download</text>
+<rect x="659" y="221" width="30" height="28" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="716" cy="236" r="12" fill="#d13438"/>
+<text x="716" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">7</text>
+<rect x="730" y="170" width="250" height="330" rx="4" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="746" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#242424" font-weight="600" text-anchor="start">Restore</text>
+<circle cx="753" cy="230" r="7" fill="#fff" stroke="#605e5c" stroke-width="1.5"/>
+<circle cx="753" cy="230" r="3.5" fill="#242424"/>
+<text x="768" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Restore as copy</text>
+<text x="746" y="266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="normal" text-anchor="start">Name</text>
+<rect x="746" y="274" width="218" height="28" rx="2" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="754" y="293" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">Report (restored).docx</text>
+<circle cx="753" cy="330" r="7" fill="#fff" stroke="#605e5c" stroke-width="1.5"/>
+<text x="768" y="334" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Overwrite original file</text>
+<rect x="739" y="215" width="232" height="96" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="976" cy="232" r="12" fill="#d13438"/>
+<text x="976" y="237" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">8</text>
+<rect x="746" y="456" width="70" height="28" rx="3" fill="#0f6cbd" stroke="#0f6cbd" stroke-width="1"/>
+<text x="781.0" y="475" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">OK</text>
+<rect x="826" y="456" width="80" height="28" rx="3" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="866.0" y="475" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="middle">Cancel</text>
+<text x="990" y="552" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8a8886" text-anchor="end" font-style="italic">Illustration – not a screenshot. Buttons and texts can differ slightly in the real portal and Windows.</text>
+</svg>

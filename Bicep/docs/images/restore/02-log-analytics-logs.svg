@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Log Analytics workspace law-azfileshare, Logs: KQL mode, query editor, Run and results">
+<rect width="1000" height="560" fill="#faf9f8"/>
+<rect x="0" y="0" width="1000" height="40" rx="0" fill="#1b1a19" stroke="none" stroke-width="1"/>
+<text x="16" y="26" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#fff" font-weight="600" text-anchor="start">Microsoft Azure</text>
+<rect x="300" y="8" width="360" height="24" rx="3" fill="#3b3a39" stroke="none" stroke-width="1"/>
+<text x="312" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c8c6c4" font-weight="normal" text-anchor="start">Search resources, services, and docs (G+/)</text>
+<text x="20" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#0f6cbd" font-weight="normal" text-anchor="start">Home &gt; Log Analytics workspaces &gt; law-azfileshare</text>
+<text x="20" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#242424" font-weight="600" text-anchor="start">law-azfileshare | Logs</text>
+<rect x="0" y="108" width="210" height="452" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<line x1="210" y1="108" x2="210" y2="560" stroke="#e0e0e0" stroke-width="1"/>
+<text x="16" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Overview</text>
+<text x="16" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Activity log</text>
+<text x="16" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Access control (IAM)</text>
+<text x="16" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Tags</text>
+<rect x="4" y="227" width="202" height="24" rx="3" fill="#edebe9" stroke="none" stroke-width="1"/>
+<text x="16" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">Logs</text>
+<text x="16" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="600" text-anchor="start">Settings</text>
+<text x="16" y="298" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Tables</text>
+<text x="16" y="326" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Agents</text>
+<rect x="5" y="223" width="200" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="196" cy="239" r="12" fill="#d13438"/>
+<text x="196" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<rect x="230" y="118" width="70" height="28" rx="3" fill="#0f6cbd" stroke="#0f6cbd" stroke-width="1"/>
+<text x="265.0" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">▷ Run</text>
+<rect x="227" y="115" width="76" height="34" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="316" cy="132" r="12" fill="#d13438"/>
+<text x="316" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">6</text>
+<text x="340" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="normal" text-anchor="start">Time range: Set in query</text>
+<rect x="840" y="118" width="140" height="28" rx="3" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="852" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">KQL mode  ▾</text>
+<rect x="837" y="115" width="146" height="34" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="826" cy="132" r="12" fill="#d13438"/>
+<text x="826" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<rect x="230" y="156" width="750" height="150" rx="0" fill="#fff" stroke="#c8c6c4" stroke-width="1"/>
+<text x="244" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a8886" font-weight="normal" text-anchor="start">1</text>
+<text x="266" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#0451a5" font-weight="normal" text-anchor="start">StorageFileLogs</text>
+<text x="244" y="199" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a8886" font-weight="normal" text-anchor="start">2</text>
+<text x="266" y="199" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">| where TimeGenerated &gt; ago(30d)</text>
+<text x="244" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a8886" font-weight="normal" text-anchor="start">3</text>
+<text x="266" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">| where AccountName == 'stafsprodnoe001' and Category == 'StorageDelete'</text>
+<text x="244" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a8886" font-weight="normal" text-anchor="start">4</text>
+<text x="266" y="241" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">| where Uri has 'room01'</text>
+<text x="244" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a8886" font-weight="normal" text-anchor="start">5</text>
+<text x="266" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">| project TimeNorway = datetime_utc_to_local(TimeGenerated, 'Europe/Oslo'), OperationName, ...</text>
+<text x="244" y="283" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8a8886" font-weight="normal" text-anchor="start">6</text>
+<text x="266" y="283" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#242424" font-weight="normal" text-anchor="start">| order by TimeNorway asc</text>
+<rect x="263" y="221" width="136" height="26" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="410" cy="234" r="12" fill="#d13438"/>
+<text x="410" y="239" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<text x="230" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#242424" font-weight="600" text-anchor="start">Results</text>
+<rect x="230" y="342" width="750" height="28" rx="0" fill="#f3f2f1" stroke="none" stroke-width="1"/>
+<text x="240" y="361" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">TimeNorway</text>
+<text x="390" y="361" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">OperationName</text>
+<text x="510" y="361" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Uri</text>
+<text x="840" y="361" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">SmbPrimarySID</text>
+<line x1="230" y1="399" x2="980" y2="399" stroke="#e0e0e0" stroke-width="1"/>
+<text x="240" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">09.12.2026 21:08:27</text>
+<text x="390" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">Close</text>
+<text x="510" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">\\…\share01\DEPT1\SITE1\room01\Report.docx</text>
+<text x="840" y="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">S-1-5-21-…-12345</text>
+<line x1="230" y1="427" x2="980" y2="427" stroke="#e0e0e0" stroke-width="1"/>
+<text x="240" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">09.12.2026 21:08:34</text>
+<text x="390" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">Close</text>
+<text x="510" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">\\…\share01\DEPT1\SITE1\room01</text>
+<text x="840" y="418" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="normal" text-anchor="start">S-1-5-21-…-12345</text>
+<text x="230" y="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="normal" text-anchor="start" font-style="italic">Each row = one deleted file or folder. Note the time: pick a snapshot / restore point from before it.</text>
+<text x="990" y="552" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8a8886" text-anchor="end" font-style="italic">Illustration – not a screenshot. Buttons and texts can differ slightly in the real portal and Windows.</text>
+</svg>

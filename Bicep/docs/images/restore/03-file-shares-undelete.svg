@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Storage account File shares: Show deleted shares on, three dots on the deleted share, Undelete">
+<rect width="1000" height="500" fill="#faf9f8"/>
+<rect x="0" y="0" width="1000" height="40" rx="0" fill="#1b1a19" stroke="none" stroke-width="1"/>
+<text x="16" y="26" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#fff" font-weight="600" text-anchor="start">Microsoft Azure</text>
+<rect x="300" y="8" width="360" height="24" rx="3" fill="#3b3a39" stroke="none" stroke-width="1"/>
+<text x="312" y="25" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c8c6c4" font-weight="normal" text-anchor="start">Search resources, services, and docs (G+/)</text>
+<text x="20" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#0f6cbd" font-weight="normal" text-anchor="start">Home &gt; Storage accounts &gt; stafsprodnoe001</text>
+<text x="20" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#242424" font-weight="600" text-anchor="start">stafsprodnoe001 | File shares</text>
+<rect x="0" y="108" width="210" height="392" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<line x1="210" y1="108" x2="210" y2="500" stroke="#e0e0e0" stroke-width="1"/>
+<text x="28" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Overview</text>
+<text x="28" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Activity log</text>
+<text x="28" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Access control (IAM)</text>
+<text x="16" y="216" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="600" text-anchor="start">Data storage</text>
+<rect x="4" y="225" width="202" height="24" rx="3" fill="#edebe9" stroke="none" stroke-width="1"/>
+<text x="28" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">File shares</text>
+<text x="16" y="270" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="600" text-anchor="start">Security + networking</text>
+<text x="28" y="296" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Networking</text>
+<rect x="5" y="221" width="200" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="196" cy="237" r="12" fill="#d13438"/>
+<text x="196" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<rect x="230" y="118" width="100" height="28" rx="3" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="280.0" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="middle">+ File share</text>
+<rect x="340" y="118" width="80" height="28" rx="3" fill="#fff" stroke="#8a8886" stroke-width="1"/>
+<text x="380.0" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="middle">↻ Refresh</text>
+<rect x="750" y="124" width="36" height="18" rx="9" fill="#0f6cbd" stroke="none" stroke-width="1"/>
+<circle cx="777" cy="133" r="6" fill="#fff"/>
+<text x="796" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">Show deleted shares</text>
+<rect x="745" y="117" width="196" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="956" cy="133" r="12" fill="#d13438"/>
+<text x="956" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<rect x="230" y="160" width="750" height="28" rx="0" fill="#f3f2f1" stroke="none" stroke-width="1"/>
+<text x="240" y="179" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Name</text>
+<text x="440" y="179" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Status</text>
+<text x="600" y="179" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Quota</text>
+<text x="720" y="179" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#242424" font-weight="600" text-anchor="start">Deleted</text>
+<text x="240" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0f6cbd" font-weight="normal" text-anchor="start">share01</text>
+<text x="440" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#107c10" font-weight="normal" text-anchor="start">Available</text>
+<text x="600" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">100 GiB</text>
+<text x="720" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start"></text>
+<text x="950" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#242424" font-weight="bold" text-anchor="start">…</text>
+<line x1="230" y1="222" x2="980" y2="222" stroke="#e0e0e0" stroke-width="1"/>
+<rect x="230" y="224" width="750" height="32" rx="0" fill="#fdf3f4" stroke="none" stroke-width="1"/>
+<text x="240" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a19f9d" font-weight="normal" text-anchor="start">share02</text>
+<text x="440" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#d13438" font-weight="600" text-anchor="start">Deleted</text>
+<text x="600" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">100 GiB</text>
+<text x="720" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">16.12.2026 09:15</text>
+<text x="950" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#242424" font-weight="bold" text-anchor="start">…</text>
+<line x1="230" y1="256" x2="980" y2="256" stroke="#e0e0e0" stroke-width="1"/>
+<text x="240" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#0f6cbd" font-weight="normal" text-anchor="start">share03</text>
+<text x="440" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#107c10" font-weight="normal" text-anchor="start">Available</text>
+<text x="600" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start">100 GiB</text>
+<text x="720" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="normal" text-anchor="start"></text>
+<text x="950" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#242424" font-weight="bold" text-anchor="start">…</text>
+<line x1="230" y1="290" x2="980" y2="290" stroke="#e0e0e0" stroke-width="1"/>
+<rect x="939" y="223" width="32" height="32" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<circle cx="990" cy="240" r="12" fill="#d13438"/>
+<text x="990" y="245" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">5</text>
+<rect x="790" y="256" width="170" height="74" rx="3" fill="#fff" stroke="#c8c6c4" stroke-width="1"/>
+<text x="806" y="280" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#242424" font-weight="600" text-anchor="start">Undelete</text>
+<rect x="794" y="264" width="162" height="26" rx="0" fill="none" stroke="none" stroke-width="1"/>
+<rect x="793" y="261" width="164" height="30" rx="4" fill="none" stroke="#d13438" stroke-width="2.5"/>
+<text x="806" y="312" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#a19f9d" font-weight="normal" text-anchor="start">Properties</text>
+<text x="230" y="380" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#605e5c" font-weight="normal" text-anchor="start" font-style="italic">Deleted shares are kept for 14 days. Undelete brings back files, folders and permissions.</text>
+<text x="990" y="492" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8a8886" text-anchor="end" font-style="italic">Illustration – not a screenshot. Buttons and texts can differ slightly in the real portal and Windows.</text>
+</svg>
